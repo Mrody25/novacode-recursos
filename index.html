@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovaCode — Manuales prácticos de Machine Learning y COBOL en español</title>
+<meta name="description" content="Recursos digitales en español para aprender Machine Learning y COBOL con proyectos guiados, código probado, muestras gratuitas y guías gratis.">
+<meta property="og:title" content="NovaCode — Manuales prácticos de Machine Learning y COBOL en español">
+<meta property="og:description" content="Dos manuales prácticos con proyectos en Python y GnuCOBOL, muestras gratuitas y guías gratis. Aprende programando en español.">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#0b1220;--surface:#141f32;--surface2:#18283c;--line:#27405a;--white:#f8fafc;--soft:#cbd5e1;--muted:#94a3b8;--teal:#2dd4bf;--gold:#f2b84b;--pink:#f472b6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--white);line-height:1.55}
+a{color:var(--teal)}.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{padding:18px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,18,32,.94);backdrop-filter:blur(8px);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:800;letter-spacing:.4px;font-size:20px}.brand span{color:var(--teal)}
+.nav a{color:var(--soft);text-decoration:none;font-size:14px;margin-left:14px}.nav a:hover{color:var(--white)}
+.hero{padding:64px 0 40px;background:radial-gradient(circle at 85% 10%,#17304a 0,transparent 42%)}
+.pill{display:inline-block;background:var(--teal);color:var(--bg);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;letter-spacing:.3px}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.08;margin:18px 0 14px;font-weight:800}
+h1 .g{color:var(--teal)}h1 .o{color:var(--gold)}.lead{font-size:19px;color:var(--soft);max-width:720px;margin:0 0 26px}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px;border:1px solid var(--line);color:var(--white);background:var(--surface)}
+.btn.primary{background:var(--teal);color:#08111e;border-color:transparent}.btn.gold{background:var(--gold);color:#08111e;border-color:transparent}.btn:hover{filter:brightness(1.06)}
+.sub{display:flex;flex-wrap:wrap;gap:10px;color:var(--muted);font-size:13px;margin-top:6px}.sub span{border:1px solid var(--line);border-radius:999px;padding:5px 11px}
+section{padding:46px 0;border-top:1px solid var(--line)}h2{font-size:30px;margin:0 0 8px;font-weight:800}.sectionlead{color:var(--soft);max-width:760px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column}
+.card.hi{border-color:var(--gold);background:linear-gradient(180deg,#1a2d41,#141f32)}.card h3{margin:0 0 4px;font-size:21px}.card .tag{font-size:12px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.6px}.card.hi .tag{color:var(--gold)}
+.price{font-size:26px;font-weight:800;margin:8px 0 6px}.price small{font-size:14px;color:var(--muted);font-weight:400}.card ul{padding-left:18px;margin:8px 0 18px;color:var(--soft);font-size:14.5px}.card ul li{margin:5px 0}.card .cta{margin-top:auto;display:inline-block;text-align:center;text-decoration:none;font-weight:700;padding:11px 14px;border-radius:10px;background:var(--surface2);border:1px solid var(--line);color:var(--white)}
+.card .cta.strong{background:var(--teal);color:#08111e;border-color:transparent}.card.hi .cta.strong{background:var(--gold);color:#08111e}
+.free{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px}.free b{font-size:15px}.free a{font-weight:700;text-decoration:none}.free span{color:var(--muted);font-size:13px}
+.two{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start}@media(max-width:780px){.two{grid-template-columns:1fr}.nav .links{display:none}}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}.box h3{margin-top:0}.faq p{color:var(--soft);margin:10px 0 16px}.faq strong{color:var(--white)}
+pre{background:#08111e;border:1px solid var(--line);border-radius:12px;padding:14px;overflow:auto;font-size:13px;color:#d7e3f1}code{font-family:Consolas,"Courier New",monospace}
+footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);font-size:13.5px}footer a{color:var(--soft)}
+.note{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">Nova<span>Code</span></div><div class="links"><a href="#productos">Productos</a><a href="#gratis">Gratis</a><a href="#ejemplos">Ejemplos</a><a href="#faq">FAQ</a><a href="https://ko-fi.com/novacodegoods/shop?utm_source=github_pages&utm_medium=nav&utm_campaign=shop">Tienda ↗</a></div></div></header>
+
+<main>
+<section class="hero" style="border-top:0"><div class="wrap">
+<span class="pill">RECURSOS DIGITALES EN ESPAÑOL</span>
+<h1>Aprende <span class="g">Machine Learning</span> y <span class="o">COBOL</span> con proyectos reales</h1>
+<p class="lead">Dos manuales prácticos en español con todos sus archivos de práctica: proyectos guiados, código probado en local y datos ficticios. Empieza con una muestra gratis o llévate el pack completo.</p>
+<div class="buttons">
+<a class="btn gold" href="https://ko-fi.com/s/9904eb199b?utm_source=github_pages&utm_medium=hero&utm_campaign=pack">Ver el pack ML + COBOL · 12 €</a>
+<a class="btn primary" href="https://ko-fi.com/s/8304c8e35e?utm_source=github_pages&utm_medium=hero&utm_campaign=checklist">Recursos gratis</a>
+</div>
+<div class="sub"><span>PDF + ZIP</span><span>22 proyectos y programas</span><span>Datos sintéticos</span><span>Ayuda de IA declarada</span></div>
+</div></section>
+
+<section id="productos"><div class="wrap">
+<h2>Manuales y pack</h2>
+<p class="sectionlead">Productos digitales de pago con descarga inmediata en Ko-fi. Prueba antes con las muestras gratuitas de 7 páginas.</p>
+<div class="grid">
+<div class="card hi">
+<span class="tag">Mejor opción · Pack 2 en 1</span>
+<h3>Machine Learning + COBOL</h3>
+<div class="price">12 € <small>· ahorra 4 €</small></div>
+<ul>
+<li>2 manuales PDF de 66 páginas cada uno</li>
+<li>6 notebooks de Jupyter ejecutados y 5 proyectos en Python</li>
+<li>16 programas GnuCOBOL, 8 ejercicios y mini proyecto de nóminas</li>
+<li>Todos los ZIP, licencias y archivos de práctica</li>
+</ul>
+<a class="cta strong" href="https://ko-fi.com/s/9904eb199b?utm_source=github_pages&utm_medium=card&utm_campaign=pack">Ver pack en Ko-fi →</a>
+</div>
+<div class="card">
+<span class="tag">Machine Learning</span>
+<h3>ML práctico con IA</h3>
+<div class="price">8 €</div>
+<ul>
+<li>Regresión, clasificación, clustering, texto y tickets</li>
+<li>6 notebooks ejecutados y 5 datasets sintéticos</li>
+<li>MAE, RMSE, R², precision, recall, F1 y ROC AUC</li>
+<li>Guía de uso responsable de IA y glosario</li>
+</ul>
+<a class="cta" href="https://ko-fi.com/s/77ecbf0358?utm_source=github_pages&utm_medium=card&utm_campaign=ml_manual">Ver manual en Ko-fi →</a>
+</div>
+<div class="card">
+<span class="tag">COBOL</span>
+<h3>COBOL desde cero</h3>
+<div class="price">8 €</div>
+<ul>
+<li>Instalación de GnuCOBOL en Windows y primer programa</li>
+<li>16 programas probados y 8 ejercicios resueltos</li>
+<li>Ficheros secuenciales, FILE STATUS, tablas OCCURS</li>
+<li>Puentes con Python y Java + introducción a JCL y mainframe</li>
+</ul>
+<a class="cta" href="https://ko-fi.com/s/4660c5e71f?utm_source=github_pages&utm_medium=card&utm_campaign=cobol_manual">Ver manual en Ko-fi →</a>
+</div>
+</div>
+</div></section>
+
+<section id="gratis"><div class="wrap">
+<h2>Recursos gratuitos (0 €)</h2>
+<p class="sectionlead">Descargas directas en Ko-fi, sin registro. Puedes usarlos aunque no compres nada.</p>
+<div class="grid">
+<div class="free"><b>Guía: 5 errores al empezar con Machine Learning</b><span>PDF de 2 páginas · checklist de 7 preguntas · plan de 5 días</span><a href="https://ko-fi.com/s/366949f84d?utm_source=github_pages&utm_medium=free&utm_campaign=ml_errors_guide">Descargar guía →</a></div>
+<div class="free"><b>Muestra de Machine Learning (7 páginas)</b><span>Introducción, conceptos clave y fragmento del proyecto de regresión</span><a href="https://ko-fi.com/s/e850f31f4a?utm_source=github_pages&utm_medium=free&utm_campaign=ml_sample">Descargar muestra →</a></div>
+<div class="free"><b>Muestra de COBOL desde cero (7 páginas)</b><span>Qué es COBOL, instalación de GnuCOBOL y fragmento comentado</span><a href="https://ko-fi.com/s/53e7493544?utm_source=github_pages&utm_medium=free&utm_campaign=cobol_sample">Descargar muestra →</a></div>
+<div class="free"><b>Checklist: organiza tus clientes y cobros</b><span>PDF de 2 páginas en español · 10 pasos para freelancers</span><a href="https://ko-fi.com/s/8304c8e35e?utm_source=github_pages&utm_medium=free&utm_campaign=checklist">Descargar checklist →</a></div>
+<div class="free"><b>5 emails listos para clientes freelance</b><span>Consulta, presupuesto, recordatorio de pago, onboarding y cierre</span><a href="https://ko-fi.com/s/82c32da283?utm_source=github_pages&utm_medium=free&utm_campaign=emails">Descargar plantilla →</a></div>
+</div>
+</div></section>
+
+<section id="ejemplos"><div class="wrap">
+<h2>Ejemplos gratuitos en este repositorio</h2>
+<div class="two">
+<div class="box">
+<h3>Demo de regresión en Python</h3>
+<p class="note">Un script corto y completo: genera datos sintéticos de alquiler, entrena una regresión lineal y calcula MAE, RMSE y R².</p>
+<pre><code>python demo_regresion.py</code></pre>
+<p><a href="demo_regresion.py">Ver demo_regresion.py</a></p>
+</div>
+<div class="box">
+<h3>Hola mundo en GnuCOBOL</h3>
+<p class="note">Un programa COBOL mínimo para comprobar que GnuCOBOL funciona en tu máquina antes de empezar con los proyectos del manual.</p>
+<pre><code>cobc -x hola.cob
+./hola</code></pre>
+<p><a href="hola.cob">Ver hola.cob</a></p>
+</div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Preguntas frecuentes</h2>
+<div class="two faq">
+<div class="box"><p><strong>¿Necesito saber programar?</strong></p><p>No para empezar: los manuales explican la instalación y los conceptos desde cero, con pasos guiados y código comentado.</p><p><strong>¿Los datos son reales?</strong></p><p>No. Los datasets y ejemplos son ficticios o sintéticos; no se usan datos reales de clientes.</p></div>
+<div class="box"><p><strong>¿Se creó con IA?</strong></p><p>Sí. Los productos y este sitio se prepararon con ayuda de IA y se revisaron y probaron localmente antes de publicarse.</p><p><strong>¿Dónde compro y descargo?</strong></p><p>Los pagos y descargas se gestionan en <a href="https://ko-fi.com/novacodegoods/shop?utm_source=github_pages&utm_medium=faq&utm_campaign=shop">Ko-fi</a>.</p></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>NovaCode · Recursos digitales en español · Precios en euros · 2026</p>
+<p>Material educativo general, sin garantía de resultados ni asesoramiento profesional. Ayuda de IA declarada. Este sitio no usa cookies ni rastreadores; algunos enlaces a Ko-fi incluyen etiquetas UTM para medir visitas.</p>
+</div></footer>
+</body>
+</html>
